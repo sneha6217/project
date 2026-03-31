@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraudguard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='sneha.css') }}">
+</head>
+<body>
+
+<nav id="navbar">
+    <div class="logo-group">
+        <div class="shield-box"> 
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+        </div>
+        <span class="brand">Fraudshield</span>
+    </div>
+    <div id="side-menu" class="nav-links">
+        <a href="#">Home</a>
+        <a href="{{ url_for('dashboard')}}">Dashboard</a> 
+        <a href="#">Scam Checker</a>
+        <a href="#">Scam Alert</a> 
+        <a href="#">Safety Tips</a>
+        <a href="#">Recovery Guide</a>
+    </div>
+    <div class="hamburger-menu" onclick="toggleMenu()">
+        <div class="bar1"></div>
+        <div class="bar2"></div>
+        <div class="bar3"></div>
+    </div>
+</nav>
+
+<div class="hero-container">
+    <div class="badge">
+        <span class="dot"></span> Protecting thousands from fraud daily
+    </div>
+    
+    <h1 class="main-title">BE SAFE</h1>
+    <h1 class="glowing-title">BEFORE THEY STRIKE</h1>
+    
+    <p class="description">
+        Got a suspicious message, email, or call? Don't respond yet! Our AI analyzes it 
+        instantly to detect fraud patterns and tells you if it's a scam—BEFORE you lose money.
+    </p>
+
+    <div class="container">
+        <button class="btn btn-primary">
+            <i class="fa-solid fa-magnifying-glass icon"></i> Check for scam
+        </button>
+        <button class="btn btn-secondary">
+            <i class="fa-solid fa-triangle-exclamation icon"></i> Report for Scam
+        </button>
+    </div>
+</div>
+<section class="feature-section">
+    <div class="feature-card">
+        <div class="feature-icon icon-blue">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <h3> AI  Scam Detection</h3>
+        <p> paste any suspicious message and Our  AI will analyze it for fraud patterns</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon icon-orange">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+        </div>
+        <h3> Real time Alerts</h3>
+        <p> Stay informed about the latest scams reported by our community</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon icon-green">
+            <i class="fa solid  fa-book-open"></i>
+        </div>
+        <h3> Recovery Guidance</h3>
+        <p> Step -by -step help if you've been targeted or lost money to fraud </p>
+    </div>
+</section>
+<section class="stats-section">
+    <div class="stats-header">
+        <h1 class="main-title">The Scale of Problem in India</h1>
+        <p class="description">Fraud is a growing epidemic. Prevention is the only cure.</p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-icon icon-blue">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+            </div>
+            <h2 class="stat-number">₹22,945 Cr</h2>
+            <p class="stat-title">Total losses in 2023</p>
+            <p class="stat-sub">As per MHA 'Cyber Safe' report</p>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon icon-green">
+                <i class="fa-solid fa-file-invoice"></i>
+            </div>
+            <h2 class="stat-number">1.13M+</h2>
+            <p class="stat-title">Fraud complaints filed</p>
+            <p class="stat-sub">National Cyber Crime Portal</p>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon icon-orange">
+                <i class="fa-solid fa-comments"></i>
+            </div>
+            <h2 class="stat-number">65%</h2>
+            <p class="stat-title">UPI & Bank frauds</p>
+            <p class="stat-sub">Most common digital frauds</p>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon icon-red">
+                <i class="fa-solid fa-map-location-dot"></i>
+            </div>
+            <h2 class="stat-number">Jamtara & Nuh</h2>
+            <p class="stat-title">Major Fraud Hotspots</p>
+            <p class="stat-sub">Most active Scamming hubs</p>
+        </div>
+    </div>
+</section>
+
+<section class="rules-section">
+    <div class="rules-header">
+        <div class="mini-badge">PREVENTION IS BETTER THAN RECOVERY</div>
+        <h1 class="main-title">Spot Scams <span class="highlight-blue">Before They Get You</span></h1>
+        <p class="description">6 rules that protect you from 99% of scams — memorize them.</p>
+    </div>
+
+    <div class="rules-grid">
+        <div class="rule-card">
+            <div class="icon-box icon-blue">
+                <span class="number">01</span>
+                <i class="fa-solid fa-eye"></i>
+            </div>
+            <span class="tag">IDENTITY CHECK</span>
+            <h3>Verify Before You Trust</h3>
+            <p>Always verify sender details independently. If someone claims to be from your bank, hang up.</p>
+        </div>
+        <div class="rule-card">
+            <div class="icon-box icon-purple">
+                <span class="number">02</span>
+                <i class="fa-solid fa-comment-dots"></i>
+            </div>
+            <span class="tag">USE AI TOOL</span>
+            <h3>Check Messages First</h3>
+            <p>Before responding to suspicious messages — paste it in our Scam Checker. 10 seconds can save you.</p>
+        </div>
+        <div class="rule-card">
+            <div class="icon-box icon-red">
+                <span class="number">03</span>
+                <i class="fa-solid fa-lock"></i>
+            </div>
+            <span class="tag">GOLDEN RULE</span>
+            <h3>Never Share OTP / Passwords</h3>
+            <p>Real companies NEVER ask for OTPs, passwords, or CVVs. If someone asks — it's a scam.</p>
+        </div>
+        <div class="rule-card">
+            <div class="icon-box icon-orange">
+                <span class="number">04</span>
+                <i class="fa-solid fa-circle-exclamation"></i>
+            </div>
+            <span class="tag">PRESSURE TACTIC</span>
+            <h3>Urgency = Red Flag</h3>
+            <p>Scammers create fake urgency like 'Account will be closed!'. Legitimate companies give you time.</p>
+        </div>
+        <div class="rule-card">
+            <div class="icon-box icon-green">
+                <span class="number">05</span>
+                <i class="fa-solid fa-link"></i>
+            </div>
+            <span class="tag">PHISHING DEFENSE</span>
+            <h3>Check URLs Before Clicking</h3>
+            <p>Look for misspellings like 'arnaz0n.com'. One wrong character and your data is gone.</p>
+        </div>
+<div class="rule-card">
+    <div class="icon-box icon-blue-shield">
+        <span class="number">06</span>
+        <i class="fa-solid fa-shield-halved"></i> 
+    </div>
+    <span class="tag">ACCOUNT SAFETY</span>
+    <h3>Enable 2FA Everywhere</h3>
+    <p>Two-factor authentication stops scammers even if they have your password. Enable it on all banking apps today.</p>
+</div>
+
+    </div>
+</section>
+<section class="cta-banner-section">
+    <div class="cta-container">
+        <div class="cta-top-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <div class="cta-content">
+            <h2>
+                <i class="fa-solid fa-shield-halved"></i> 
+                When in doubt — check it out!
+            </h2>
+            <p>Paste any suspicious message in our AI Scam Checker. Free, instant, could save you lakhs.</p>
+        </div>
+        <button class="btn-check-now">
+            Check Now <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+</section>
+
+<section class="scam-section">
+    <div class="scam-header">
+        <div class="mini-badge-red">
+            <span class="red-dot"></span> KNOW YOUR ENEMY
+        </div>
+        <h1 class="main-title">Common Scam Types</h1>
+        <p class="description">Knowledge is your first line of defense. Learn to spot them.</p>
+    </div>
+
+    <div class="scam-grid">
+        <div class="scam-card">
+            <div class="scam-top bg-red">
+                <span class="risk-tag">HIGH</span>
+                <i class="fa-solid fa-phone-volume icon-main"></i>
+                <h3>Vishing</h3>
+                <span class="sub-text">Phone Scams</span>
+            </div>
+            <div class="scam-bottom">
+                <p>Fake calls from banks or authorities to steal your data.</p>
+            </div>
+        </div>
+        <div class="scam-card">
+            <div class="scam-top bg-blue">
+                <span class="risk-tag">HIGH</span>
+                <i class="fa-solid fa-envelope-open-text icon-main"></i>
+                <h3>Phishing</h3>
+                <span class="sub-text">Email Fraud</span>
+            </div>
+            <div class="scam-bottom">
+                <p>Fraudulent emails with fake links to steal login info.</p>
+            </div>
+        </div>
+        <div class="scam-card">
+            <div class="scam-top bg-green">
+                <span class="risk-tag">HIGH</span>
+                <i class="fa-solid fa-comment-sms icon-main"></i>
+                <h3>SMS/WhatsApp</h3>
+                <span class="sub-text">Message Scams</span>
+            </div>
+            <div class="scam-bottom">
+                <p>Fake KYC alerts, OTP requests & prize messages.</p>
+            </div>
+        </div>
+        <div class="scam-card">
+            <div class="scam-top bg-purple">
+                <span class="risk-tag">MEDIUM</span>
+                <i class="fa-solid fa-laptop-medical icon-main"></i>
+                <h3>Tech Support</h3>
+                <span class="sub-text">Fake Helpline</span>
+            </div>
+            <div class="scam-bottom">
+                <p>Fake customer care used to gain remote access to your device.</p>
+            </div>
+        </div>
+        <div class="scam-card">
+            <div class="scam-top bg-orange">
+                <span class="risk-tag">CRITICAL</span>
+                <i class="fa-solid fa-chart-line icon-main"></i>
+                <h3>Investment</h3>
+                <span class="sub-text">Fake Returns</span>
+            </div>
+            <div class="scam-bottom">
+                <p>Ponzi schemes promising huge returns in days.</p>
+            </div>
+        </div>
+        <div class="scam-card">
+            <div class="scam-top bg-dark-red">
+                <span class="risk-tag">CRITICAL</span>
+                <i class="fa-solid fa-user-shield icon-main"></i>
+                <h3>Impersonation</h3>
+                <span class="sub-text">Digital Arrest</span>
+            </div>
+            <div class="scam-bottom">
+                <p>Scammers pretending to be Police via video calls.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="summary-stats">
+    <div class="summary-container">
+        <div class="summary-item">
+            <h2 class="text-red">₹1.77L Cr</h2>
+            <p>Lost to cyber fraud in India (2024)</p>
+        </div>
+        <div class="summary-item">
+            <h2 class="text-orange">7,49,966</h2>
+            <p>Cybercrime cases filed</p>
+        </div>
+        <div class="summary-item">
+            <h2 class="text-green">1930</h2>
+            <p>National Cybercrime Helpline</p>
+        </div>
+    </div>
+</section>
+    <div class="hero-content">
+        <div class="hero-shield-box">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <h1 class="hero-title">Stay Protected. <br> <span class="text-cyan">Stay Informed.</span></h1>
+        
+        <p class="hero-desc">
+            Received a suspicious email, SMS, or WhatsApp? Paste it in our AI detector 
+            <strong>RIGHT NOW</strong> before responding. It's free and takes only 10 seconds!
+        </p>
+
+        <div class="cta-input-group">
+            <button class="btn-white">
+                Check a Message Now <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <input type="text" class="dark-input" placeholder="Paste your message here...">
+        </div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-grid">
+        <div class="footer-col about-col">
+            <div class="footer-logo">
+                <div class="shield-icon-blue">
+                    
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <span class="footer-brand">Fraudshield</span>
+            </div>
+            <p class="footer-desc">
+                Protecting you from cyber fraud with AI-powered detection, 
+                community alerts, and comprehensive recovery guidance.
+            </p>
+        </div>
+        <div class="footer-col links-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Scam Checker</a></li>
+                <li><a href="#">Report a Scam</a></li>
+                <li><a href="#">Scam Alerts</a></li>
+                <li><a href="#">Recovery Guide</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col contacts-col">
+            <h3>Emergency Contacts</h3>
+            <p><strong>Cyber Crime:</strong> 1930</p>
+            <p><strong>National Helpline:</strong> cybercrime.gov.in</p>
+            <p><strong>Consumer Helpline:</strong> 1800-11-4000</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Fraudshield. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="{{ url_for('static', filename='sneha.js') }}"></script>
+
+</body>
+</html>
